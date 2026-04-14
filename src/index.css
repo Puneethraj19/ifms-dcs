@@ -7,7 +7,12 @@
     scroll-behavior: smooth;
   }
   body {
-    @apply antialiased text-slate-800 bg-slate-50;
+    @apply antialiased text-slate-800 bg-[#F6F8FB];
+  }
+
+  ::selection {
+    background: #d5af37;
+    color: #0f172a;
   }
 }
 
@@ -229,4 +234,54 @@
 
 .delay-300 {
   animation-delay: 0.3s;
+}
+
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes fadeScaleIn {
+  from {
+    opacity: 0;
+    transform: translateY(24px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes riseIn {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 7s ease-in-out infinite;
+}
+
+.animate-fade-scale-in {
+  animation: fadeScaleIn 0.85s ease-out both;
+}
+
+.animate-rise-in {
+  animation: riseIn 0.75s ease-out both;
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
 }

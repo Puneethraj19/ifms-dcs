@@ -4,11 +4,11 @@ import MainLayout from '../layouts/MainLayout';
 import Loader from '../components/ui/Loader';
 
 // Lazy pages
-const Home = lazy(() => import('../pages/Home/Home'));
-const Services = lazy(() => import('../pages/Services/Services'));
-const Gallery = lazy(() => import('../pages/Gallery/Gallery'));
-const About = lazy(() => import('../pages/About/About'));
-const Contact = lazy(() => import('../pages/Contact/Contact'));
+const Home = lazy(() => import('../pages/Home'));
+const Services = lazy(() => import('../pages/Services'));
+const Gallery = lazy(() => import('../pages/Gallery'));
+const About = lazy(() => import('../pages/About'));
+const Contact = lazy(() => import('../pages/Contact'));
 const ServiceDetailTemplate = lazy(() => import('../components/templates/ServiceDetailTemplate'));
 
 import useScrollToTop from '../hooks/useScrollToTop';

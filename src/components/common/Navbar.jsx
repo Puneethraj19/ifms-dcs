@@ -18,7 +18,7 @@ const Navbar = () => {
   };
 
   return (
-    <nav className="bg-white sticky top-0 z-50 py-2 border-b border-gray-100">
+    <nav className="sticky top-0 z-50 border-b border-white/70 bg-white/90 py-2 shadow-[0_8px_30px_rgba(15,23,42,0.04)] backdrop-blur-xl">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-24">
           {/* Logo */}
@@ -46,8 +46,8 @@ const Navbar = () => {
               <Link
                 key={link.name}
                 to={link.path}
-                className={`text-lg font-medium transition-colors hover:text-blue-900 ${
-                  isActive(link.path) ? 'text-blue-900 font-bold border-b-2 border-blue-900' : 'text-slate-600'
+                className={`rounded-full px-4 py-2 text-sm font-semibold tracking-wide transition-all duration-300 hover:bg-slate-100 hover:text-blue-900 ${
+                  isActive(link.path) ? 'bg-[#0F3B73] text-white shadow-md hover:bg-[#0F3B73] hover:text-white' : 'text-slate-600'
                 }`}
               >
                 {link.name}
@@ -59,7 +59,7 @@ const Navbar = () => {
           <div className="hidden lg:block">
             <Link 
               to="/contact" 
-              className="bg-[#d4a017] text-[#1e293b] px-8 py-3 rounded-xl font-bold text-lg hover:bg-[#c49010] transition duration-300 shadow-sm"
+              className="bg-[#d4a017] text-[#1e293b] px-8 py-3 rounded-full font-bold text-lg shadow-sm transition duration-300 hover:-translate-y-0.5 hover:bg-[#c49010]"
             >
               Contact Us
             </Link>
@@ -79,7 +79,7 @@ const Navbar = () => {
 
       {/* Mobile Menu */}
       {isOpen && (
-        <div className="lg:hidden bg-white border-t border-slate-100 shadow-lg absolute w-full animate-in slide-in-from-top duration-300">
+        <div className="lg:hidden absolute w-full border-t border-slate-100 bg-white/98 shadow-lg backdrop-blur-xl animate-in slide-in-from-top duration-300">
           <div className="px-4 pt-4 pb-8 space-y-4 text-center">
             {links.map((link) => (
               <Link
@@ -87,8 +87,8 @@ const Navbar = () => {
                 to={link.path}
                 className={`block px-3 py-4 text-xl font-medium ${
                   isActive(link.path)
-                    ? 'text-blue-900 bg-blue-50'
-                    : 'text-slate-600 hover:text-blue-900 hover:bg-slate-50'
+                    ? 'text-white bg-[#0F3B73] rounded-2xl'
+                    : 'text-slate-600 hover:text-blue-900 hover:bg-slate-50 rounded-2xl'
                 }`}
                 onClick={() => setIsOpen(false)}
               >
@@ -97,7 +97,7 @@ const Navbar = () => {
             ))}
             <Link 
               to="/contact" 
-              className="block bg-[#d4a017] text-[#1e293b] px-5 py-4 rounded-xl font-bold text-xl"
+              className="block rounded-2xl bg-[#d4a017] px-5 py-4 text-xl font-bold text-[#1e293b]"
               onClick={() => setIsOpen(false)}
             >
               Contact Us
