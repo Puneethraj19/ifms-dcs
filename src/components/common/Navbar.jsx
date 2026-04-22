@@ -18,25 +18,17 @@ const Navbar = () => {
   };
 
   return (
-    <nav className="sticky top-0 z-50 border-b border-white/70 bg-white/90 py-2 shadow-[0_8px_30px_rgba(15,23,42,0.04)] backdrop-blur-xl">
+    <nav className="sticky top-0 z-50 border-b border-white/70 bg-white/90 py-1 shadow-[0_8px_30px_rgba(15,23,42,0.04)] backdrop-blur-xl">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-24">
+        <div className="flex justify-between items-center h-20">
           {/* Logo */}
           <div className="flex-shrink-0">
             <Link to="/" className="flex items-center">
-              <div className="border-2 border-[#d4a017] p-1 bg-white">
-                <div className="flex flex-col items-center">
-                  <div className="flex items-center gap-1">
-                    <div className="w-6 h-6 rounded-full border-2 border-blue-600 flex items-center justify-center">
-                      <div className="w-3 h-3 bg-red-500 transform rotate-45"></div>
-                    </div>
-                    <span className="text-3xl font-bold text-[#1e293b] tracking-tighter">iFMS</span>
-                  </div>
-                  <div className="bg-[#1e293b] text-white text-[6px] px-1 py-0.5 leading-tight text-center uppercase tracking-widest font-semibold">
-                    International Facility Management<br />Services
-                  </div>
-                </div>
-              </div>
+              <img
+                src="/logo.png"
+                alt="IFMS Logo"
+                className="h-[4.4rem] w-auto"
+              />
             </Link>
           </div>
           
@@ -46,7 +38,7 @@ const Navbar = () => {
               <Link
                 key={link.name}
                 to={link.path}
-                className={`rounded-full px-4 py-2 text-sm font-semibold tracking-wide transition-all duration-300 hover:bg-slate-100 hover:text-blue-900 ${
+                className={`rounded-full px-4 py-2 text-base font-semibold tracking-wide transition-all duration-300 hover:bg-slate-100 hover:text-blue-900 ${
                   isActive(link.path) ? 'bg-[#0F3B73] text-white shadow-md hover:bg-[#0F3B73] hover:text-white' : 'text-slate-600'
                 }`}
               >

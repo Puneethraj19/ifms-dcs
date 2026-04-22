@@ -12,18 +12,8 @@ const Footer = () => {
           
           {/* Logo and About Section */}
           <div className="space-y-6">
-            <Link to="/" className="inline-block rounded-xl bg-white p-2 border border-[#d4a017] shadow-lg shadow-black/10">
-              <div className="flex flex-col items-center">
-                <div className="flex items-center gap-1">
-                  <div className="w-5 h-5 rounded-full border-2 border-blue-600 flex items-center justify-center">
-                    <div className="w-2.5 h-2.5 bg-red-500 transform rotate-45"></div>
-                  </div>
-                  <span className="text-2xl font-bold text-[#1e293b] tracking-tighter">iFMS</span>
-                </div>
-                <div className="bg-[#1e293b] text-white text-[5px] px-1 py-0.5 leading-tight text-center uppercase tracking-widest font-semibold">
-                  International Facility Management<br />Services
-                </div>
-              </div>
+            <Link to="/" className="inline-block">
+              <img src="/logo.png" alt="IFMS Logo" className="h-14 w-auto" />
             </Link>
             <p className="text-slate-300 text-base leading-relaxed max-w-xs">
               Setting the standard in professional facility management solutions across India. Reliable, Efficient, and Innovative.

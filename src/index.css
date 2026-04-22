@@ -14,6 +14,12 @@
     background: #d5af37;
     color: #0f172a;
   }
+
+  body *:not(input):not(textarea):not([contenteditable='true']) {
+    user-select: none;
+    -webkit-user-select: none;
+    caret-color: transparent;
+  }
 }
 
 /* Moved from App.css */
@@ -284,4 +290,56 @@
   background: rgba(255, 255, 255, 0.72);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
+}
+
+.hero-fit {
+  height: calc(100svh - 88px);
+}
+
+/* Expand the main content shell across the site where max-w-7xl is used */
+.max-w-7xl {
+  width: min(96rem, 90%);
+  max-width: 96rem;
+}
+
+@media (max-height: 860px) {
+  .hero-grid {
+    gap: 1rem;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+  }
+
+  .hero-title {
+    margin-top: 0.75rem;
+    font-size: clamp(2.2rem, 4.1vw, 3.3rem);
+    line-height: 1.02;
+  }
+
+  .hero-copy {
+    margin-top: 0.75rem;
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+
+  .hero-pills {
+    margin-top: 0.75rem;
+    gap: 0.5rem;
+  }
+
+  .hero-actions {
+    margin-top: 1rem;
+    gap: 0.75rem;
+  }
+
+  .hero-stats {
+    display: none;
+  }
+
+  .hero-card-image {
+    height: 210px;
+  }
+
+  .hero-side-note {
+    display: none;
+  }
 }
