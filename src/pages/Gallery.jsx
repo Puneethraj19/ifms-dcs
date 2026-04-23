@@ -8,7 +8,7 @@ const Gallery = () => {
     tall: true
   },
   {
-    src: 'https://images.pexels.com/photos/14431051/pexels-photo-14431051.jpeg'
+    src: 'ht=tps://images.pexels.com/photos/14431051/pexels-photo-14431051.jpeg'
   },
   {
     src: 'https://images.pexels.com/photos/18111488/pexels-photo-18111488.jpeg'
