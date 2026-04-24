@@ -4,36 +4,39 @@ import { servicesData } from '../../data/servicesData';
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
-  
+
   return (
     <footer className="bg-[#0A2A52] text-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-8">
+      
+      {/* Main Footer */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           
-          {/* Logo and About Section */}
-          <div className="space-y-6">
-            <Link to="/" className="inline-block">
-              <img src="/logo.png" alt="IFMS Logo" className="h-14 w-auto" />
+          {/* Logo */}
+          <div className="space-y-4">
+            <Link to="/">
+              <img src="/logo.png" alt="IFMS Logo" className="h-10" />
             </Link>
-            <p className="text-slate-300 text-base leading-relaxed max-w-xs">
-              Setting the standard in professional facility management solutions across India. Reliable, Efficient, and Innovative.
+            <p className="text-slate-300 text-sm leading-relaxed">
+              Professional facility management solutions across India.
             </p>
-            <div className="flex space-x-4">
-              <a href="#" className="w-10 h-10 flex items-center justify-center rounded-full bg-white/8 text-[#d4a017] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#d4a017] hover:text-[#1e293b]">
-                <Globe2 className="h-5 w-5" />
+
+            <div className="flex space-x-3">
+              <a className="w-8 h-8 flex items-center justify-center rounded-full bg-white/10 text-[#d4a017] hover:bg-[#d4a017] hover:text-black transition">
+                <Globe2 size={16} />
               </a>
-              <a href="#" className="w-10 h-10 flex items-center justify-center rounded-full bg-white/8 text-[#d4a017] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#d4a017] hover:text-[#1e293b]">
-                <Phone className="h-5 w-5" />
+              <a className="w-8 h-8 flex items-center justify-center rounded-full bg-white/10 text-[#d4a017] hover:bg-[#d4a017] hover:text-black transition">
+                <Phone size={16} />
               </a>
             </div>
           </div>
 
           {/* Quick Links */}
           <div>
-            <h3 className="text-xl font-bold text-[#d4a017] mb-8">
+            <h3 className="text-sm font-semibold text-[#d4a017] mb-4">
               Quick Links
             </h3>
-            <ul className="space-y-4">
+            <ul className="space-y-2 text-sm">
               {[
                 { label: 'Home', to: '/' },
                 { label: 'Services', to: '/services' },
@@ -44,7 +47,7 @@ const Footer = () => {
                 <li key={item.label}>
                   <Link
                     to={item.to}
-                    className="text-slate-300 hover:text-[#d4a017] transition-colors duration-300"
+                    className="text-slate-300 hover:text-[#d4a017] transition"
                   >
                     {item.label}
                   </Link>
@@ -55,15 +58,15 @@ const Footer = () => {
 
           {/* Services */}
           <div>
-            <h3 className="text-xl font-bold text-[#d4a017] mb-8">
+            <h3 className="text-sm font-semibold text-[#d4a017] mb-4">
               Services
             </h3>
-            <ul className="space-y-4 max-h-64 overflow-auto pr-2">
+            <ul className="space-y-2 text-sm max-h-40 overflow-auto pr-1">
               {servicesData.map((service) => (
                 <li key={service.id}>
                   <Link
                     to={`/services/${service.slug}`}
-                    className="text-slate-300 transition-colors duration-300 hover:text-[#d4a017]"
+                    className="text-slate-300 hover:text-[#d4a017] transition"
                   >
                     {service.title}
                   </Link>
@@ -72,30 +75,33 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* Contact Info */}
+          {/* Contact */}
           <div>
-            <h3 className="text-xl font-bold text-[#d4a017] mb-8">
-              Contact Info
+            <h3 className="text-sm font-semibold text-[#d4a017] mb-4">
+              Contact
             </h3>
-            <ul className="space-y-6">
-              <li className="flex items-start gap-4 text-slate-300">
-                <MapPin className="h-5 w-5 text-[#d4a017] shrink-0 mt-1" />
-                <span className="text-sm">K R Puram, Bangalore - 560036</span>
+            <ul className="space-y-3 text-sm text-slate-300">
+              <li className="flex gap-2">
+                <MapPin size={16} className="text-[#d4a017]" />
+                <span>K R Puram, Bangalore</span>
               </li>
-              <li className="flex items-center gap-4 text-slate-300">
-                <Mail className="h-5 w-5 text-[#d4a017] shrink-0" />
-                <span className="text-sm truncate">InternationalfacilityServices@gmail.com</span>
+              <li className="flex gap-2">
+                <Mail size={16} className="text-[#d4a017]" />
+                <span className="truncate">
+                  InternationalfacilityServices@gmail.com
+                </span>
               </li>
-              <li className="flex items-center gap-4 text-slate-300">
-                <Globe className="h-5 w-5 text-[#d4a017] shrink-0" />
-                <span className="text-sm">www.ifmsfacilityservices.co.in</span>
+              <li className="flex gap-2">
+                <Globe size={16} className="text-[#d4a017]" />
+                <span>ifmsfacilityservices.co.in</span>
               </li>
             </ul>
           </div>
 
         </div>
       </div>
-      
+
+      {/* Bottom Bar */}
       <div className="border-t border-white/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col md:flex-row justify-between items-center text-center gap-4">
           <p className="text-xs text-slate-400">
@@ -110,4 +116,4 @@ const Footer = () => {
   );
 };
 
-export default Footer;
+export default Footer; 

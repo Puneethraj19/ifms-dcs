@@ -60,7 +60,7 @@ const About = () => {
 
           <div className="overflow-hidden rounded-[2rem] border border-white shadow-2xl shadow-slate-300/60 animate-fade-scale-in delay-200">
             <img
-              src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=1976&auto=format&fit=crop"
+              src="https://images.pexels.com/photos/8867249/pexels-photo-8867249.jpeg"
               alt="Team meeting"
               className="h-[340px] w-full object-cover transition duration-700 hover:scale-105"
             />
